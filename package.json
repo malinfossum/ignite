@@ -30,7 +30,7 @@
 		"@biomejs/biome": "2.6.11",
 		"fake-indexeddb": "^6.2.9",
 		"sharp": "^0.35.6",
-		"vite": "^8.4.3",
+		"vite": "^8.4.5",
 		"vitest": "^5.1.2"
 	},
 	"allowScripts": {
