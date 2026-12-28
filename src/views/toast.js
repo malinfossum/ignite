@@ -21,7 +21,7 @@
 //
 // Action button: at most one per toast, and rendered ONLY when the caller
 // passes onAction. A toast without onAction is message-only — it must not grow
-// an "Undo" that just dismisses it. Labelled "Undo" unless the caller passes
+// an "Undo" that just dismisses it. Labeled "Undo" unless the caller passes
 // actionLabel. The label is user-visible copy, so it goes through escapeHtml
 // like every other interpolated string — even though every current caller
 // passes a literal.

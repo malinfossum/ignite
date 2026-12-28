@@ -69,7 +69,7 @@ describe("renderIconPicker", () => {
 		expect(html.match(/tabindex="0"/g)).toHaveLength(1);
 		expect(html.match(/tabindex="-1"/g)).toHaveLength(AREA_ICONS.length);
 		// The tab stop lands on the clear option, since no visible option
-		// represents the unrecognised value.
+		// represents the unrecognized value.
 		expect(flat(html)).toContain(
 			'data-icon="" aria-checked="false" tabindex="0"',
 		);

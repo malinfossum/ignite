@@ -12,6 +12,18 @@ An ADHD-friendly task app: capture a thought in one line, decide where it belong
 
 ---
 
+## Install
+
+Open the [live app](https://malinfossum.github.io/ignite/) and add it to your device:
+
+- **Android (Chrome):** menu (⋮) → **Add to Home screen**
+- **Desktop (Chrome / Edge):** the install icon in the address bar
+- **iOS (Safari):** Share → **Add to Home Screen**
+
+Once installed it runs offline, and your data stays on the device.
+
+---
+
 ## About the name
 
 *Ignite*: to set something alight; to spark.
@@ -49,43 +61,6 @@ Built to replace a cluttered subscription task app with something minimal, free,
 
 ---
 
-## Tech
-
-Vanilla HTML, CSS, and JavaScript. No frameworks. Strict MVC with a `subscribe/notify` pattern.
-
-- **Build:** Vite
-- **Persistence:** IndexedDB (hand-rolled wrapper)
-- **Offline:** hand-rolled service worker + web app manifest
-- **Test:** Vitest + fake-indexeddb (258 tests)
-- **Format / lint:** Biome
-- **Deploy:** GitHub Pages via GitHub Actions
-
----
-
-## Run locally
-
-```bash
-npm install
-npm run dev        # start the dev server
-npm run test:run   # run the tests once (use `npm test` for watch mode)
-npm run build      # production build
-npm run check      # Biome lint + format check
-```
-
----
-
-## Install
-
-Open the [live app](https://malinfossum.github.io/ignite/) and add it to your device:
-
-- **Android (Chrome):** menu (⋮) → **Add to Home screen**
-- **Desktop (Chrome / Edge):** the install icon in the address bar
-- **iOS (Safari):** Share → **Add to Home Screen**
-
-Once installed it runs offline, and your data stays on the device.
-
----
-
 ## Roadmap
 
 Planned, not yet shipped:
@@ -94,7 +69,25 @@ Planned, not yet shipped:
 - Drag-to-reorder and richer task metadata
 - A custom install prompt
 
-Design specs and implementation plans live in `docs/superpowers/`.
+---
+
+## Stack
+
+Vanilla HTML, CSS and JavaScript with no framework, in strict MVC · Vite, IndexedDB, service worker · Vitest, Biome · GitHub Pages via GitHub Actions · CI via Ward
+
+---
+
+## Development
+
+Commands, code structure, deployment and design specs: [docs/development.md](docs/development.md)
+
+---
+
+## Links
+
+- [Live app](https://malinfossum.github.io/ignite/)
+- [Releases](https://github.com/malinfossum/ignite/releases)
+- [Report an issue](https://github.com/malinfossum/ignite/issues)
 
 ---
 

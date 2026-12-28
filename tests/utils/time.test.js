@@ -198,7 +198,7 @@ describe("groupTasksForFocus", () => {
 
 describe("pickNextTask", () => {
 	// The hero reads the grouped buckets, not the raw list, so it can never
-	// promote something due next week into a card labelled "Next" on Today.
+	// promote something due next week into a card labeled "Next" on Today.
 	const groups = (over, todayList) => ({
 		overdue: over,
 		today: todayList,

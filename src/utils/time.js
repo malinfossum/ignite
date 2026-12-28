@@ -200,7 +200,7 @@ function byDueThenUntimed(a, b) {
 	}
 
 	// Explicit tie-break rather than relying on sort stability, which is engine
-	// behaviour and not a guarantee — without it the order shuffles between
+	// behavior and not a guarantee — without it the order shuffles between
 	// renders as unrelated tasks change. A STRING compare is correct here only
 	// because `createdAt` is always `new Date().toISOString()`: UTC, fixed width,
 	// so lexicographic order IS chronological. Store a local-format date in that
@@ -210,7 +210,7 @@ function byDueThenUntimed(a, b) {
 
 // The Today tab's "Next up" hero. Takes the grouped buckets rather than the raw
 // task list for two reasons: it can then never promote something due next week
-// into a card labelled "Next", and an untimed task due today stays a candidate
+// into a card labeled "Next", and an untimed task due today stays a candidate
 // instead of being mistaken for overdue (its stored midnight is behind `now`
 // from 00:01 onward).
 //

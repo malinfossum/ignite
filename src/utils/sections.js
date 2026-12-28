@@ -1,5 +1,5 @@
 // Pure helper: returns a new sections array with the target section's
-// `order` value swapped with its immediate neighbour (sorted by `order`).
+// `order` value swapped with its immediate neighbor (sorted by `order`).
 // At an edge ("up" on the first, "down" on the last) it returns the
 // input unchanged. Handles non-contiguous order values defensively.
 //
