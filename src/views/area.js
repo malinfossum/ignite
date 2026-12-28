@@ -533,7 +533,7 @@ export function createAreaView(rootEl, { areaId, callbacks }) {
 				if (addingSections.has(sectionId)) return;
 				addingSections.add(sectionId);
 				// Await and clear only on success — mirrors capture.js's commit().
-				// Clearing eagerly (the old behaviour) ate the typed text on any
+				// Clearing eagerly (the old behavior) ate the typed text on any
 				// rejected write; the held pendingAddValue must survive a failure
 				// too, or C2's re-render protection loses the same text a
 				// different way.
@@ -811,7 +811,7 @@ export function createAreaView(rootEl, { areaId, callbacks }) {
 			pendingFocusTaskId = taskId;
 		},
 		// Controller hook: after a section cascade delete, route focus to a
-		// surviving neighbour. Sets the pending flag ONLY — the controller's
+		// surviving neighbor. Sets the pending flag ONLY — the controller's
 		// applyState() after its model writes provides the consuming render.
 		// Setting it before those writes would let the first notify's render
 		// consume it, and the second render's innerHTML rewrite would then

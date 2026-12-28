@@ -35,7 +35,7 @@ export function captureChipLabel(destination, sectionName) {
 		case "none":
 			return "Add a section first";
 		default:
-			// Was the catch-all for "none" too, which silently mislabelled a
+			// Was the catch-all for "none" too, which silently mislabeled a
 			// future fifth destination.kind with "none"'s own text. Now that
 			// "none" is its own case, an unrecognized kind here is a real bug
 			// in captureDestination — throw rather than guess a label.

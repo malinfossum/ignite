@@ -23,7 +23,7 @@ export function resolveTheme(choice, prefersDark) {
 
 export function nextThemeChoice(choice) {
 	const i = THEME_CHOICES.indexOf(choice);
-	// Unrecognised input already RESOLVES as "system" (see resolveTheme), so it has
+	// Unrecognized input already RESOLVES as "system" (see resolveTheme), so it has
 	// to take system's successor. Letting indexOf's -1 fall through to index 0
 	// would return "system" itself — and the control would appear to do nothing.
 	const from = i === -1 ? THEME_CHOICES.indexOf(DEFAULT_CHOICE) : i;

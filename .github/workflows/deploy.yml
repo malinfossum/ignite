@@ -12,7 +12,7 @@ permissions:
   pages: write
   id-token: write
 
-# Let an in-flight deploy finish rather than cancelling it.
+# Let an in-flight deploy finish rather than canceling it.
 concurrency:
   group: pages
   cancel-in-progress: false

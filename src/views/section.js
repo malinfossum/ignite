@@ -126,7 +126,7 @@ function renderRenameHeader(section, pendingRenameValue) {
 }
 
 function renderMenu({ isFirst, isLast, isUndeletable }) {
-	// Boundary moves are OMITTED (not greyed) — mirrors the area menu in
+	// Boundary moves are OMITTED (not grayed) — mirrors the area menu in
 	// sidebar.js. isFirst ⇒ no Move up; isLast ⇒ no Move down.
 	const moveUpItem = isFirst
 		? ""
@@ -188,7 +188,7 @@ function renderBody(
 		.join("");
 	// Bare input, never a <form>: SubmitEvent has no isComposing, so the IME
 	// guard would be impossible. Enter is handled by the view's bindKeys.
-	// The aria-label names the section — four identically-labelled "Add task"
+	// The aria-label names the section — four identically-labeled "Add task"
 	// fields are unusable with a screen reader.
 	// value carries pendingAddValue (mirrors the rename inputs): without it,
 	// any re-render mid-typing — including the unconditional 60s tick —
@@ -244,7 +244,7 @@ function renderTaskRowWithMenu(
 		return row.replace("</li>", `${movePickerHtml}</li>`);
 	}
 
-	// Actions face. Boundary moves are OMITTED (not greyed) — mirrors the
+	// Actions face. Boundary moves are OMITTED (not grayed) — mirrors the
 	// section + area menus. "Move to…" sits after Move up/down and before
 	// Delete (Delete stays last — destructive, hardest to mis-click).
 	const moveUpItem = isFirst
